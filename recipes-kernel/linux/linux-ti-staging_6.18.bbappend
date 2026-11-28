@@ -1,0 +1,6 @@
+KERNEL_GIT_URI = "git://github.com/eaglelinuxplatform/calixto-ti-linux.git"
+KERNEL_GIT_PROTOCOL = "https"
+BRANCH = "6.18.y"
+SRCREV = "3adea38def43ae5978af612db9a1c48f2d65c458"
+KERNEL_REPRODUCIBILITY_PATCHES = ""
+FILESEXTRAPATHS:prepend := "${THISDIR}/files:"
